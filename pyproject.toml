@@ -1,0 +1,26 @@
+[tool.setuptools]
+py-modules = ["skst_safe_build"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skst_safe_build"
+version = "1.0.0b1"
+description = "A safe builder for falling back to setuptools when scikit_build_core fails due to a missing c compiler."
+authors = [
+    {name="Connor Makowski", email="conmak@mit.edu"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license="MIT"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = ["setuptools>=61.0","scikit-build-core"]
+
+[project.urls]
+"Homepage" = "https://github.com/connor-makowski/skst_safe_build"
+"Bug Tracker" = "https://github.com/connor-makowski/skst_safe_build/issues"
