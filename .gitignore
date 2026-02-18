@@ -4,6 +4,5 @@
 */__pycache__
 *.egg-info
 *.pyc
-build
 utils/*.geojson
 ignore
